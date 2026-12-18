@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Md Mozaharul Islam — AI Training Specialist &amp; Bengali Localization</title>
+  <meta name="description" content="Portfolio of Md Mozaharul Islam: AI Training Specialist, RLHF &amp; Rubric-Based Evaluation, Bengali Localization, and Multimodal QA.">
+  <meta property="og:title" content="Md Mozaharul Islam — AI Training Specialist &amp; Bengali Localization">
+  <meta property="og:description" content="Portfolio of Md Mozaharul Islam: AI Training Specialist, RLHF &amp; Rubric-Based Evaluation, Bengali Localization, and Multimodal QA.">
+  <meta property="og:image" content="./profile.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230b1f3a'/><text x='50%' y='55%' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='700' font-size='26' fill='white'>MI</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0b1f3a;
+      --blue: #1d4ed8;
+      --blue-dark: #1e40af;
+      --text: #334155;
+      --muted: #64748b;
+      --bg-soft: #f6f8fb;
+      --bg-tint: #fafbfd;
+      --line: #e2e8f0;
+      --green: #166534;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      margin: 0;
+      font-family: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4, .brand { font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace; font-variant-numeric: tabular-nums; }
+    .justify { text-align: justify; text-justify: inter-word; text-align-last: left; hyphens: none; overflow-wrap: break-word; }
+    .wrap { max-width: 1440px; margin: 0 auto; padding: 0 40px; }
+    a { color: inherit; }
+
+    /* Header */
+    header.nav {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(255,255,255,.95); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-in { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-size: 18px; font-weight: 700; letter-spacing: -.02em; color: var(--navy); text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+    nav.links { display: flex; align-items: center; gap: 28px; font-size: 15px; font-weight: 500; color: #475569; }
+    nav.links a { text-decoration: none; white-space: nowrap; }
+    nav.links a:hover { color: var(--navy); text-decoration: underline; text-underline-offset: 4px; }
+    .btn-nav {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 16px; border-radius: 6px; background: var(--navy); color: #fff;
+      text-decoration: none; font-size: 13px; font-weight: 600; white-space: nowrap; flex-shrink: 0;
+    }
+    .btn-nav:hover { background: var(--blue); }
+
+    /* Hero */
+    .hero { background: var(--bg-tint); border-bottom: 1px solid var(--line); }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px;
+      padding: 56px 40px; align-items: center;
+    }
+    .meta-line { font-size: 14px; color: #475569; margin: 0 0 16px; font-weight: 500; }
+    .meta-line .sep { color: #cbd5e1; margin: 0 8px; }
+    .meta-line .avail { color: var(--green); font-weight: 600; }
+    h1 { font-size: clamp(36px, 4.5vw, 56px); line-height: 1.08; font-weight: 800; color: var(--navy); margin: 0 0 16px; letter-spacing: -.03em; text-wrap: balance; }
+    .roles { font-size: 17px; font-weight: 600; color: var(--blue); margin: 0 0 24px; }
+    .roles .sep { color: #cbd5e1; margin: 0 8px; font-weight: 400; }
+    .lead { font-size: 17px; line-height: 1.76; color: #475569; max-width: 60ch; margin: 0 0 32px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 30px; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 6px;
+      background: var(--blue); color: #fff; text-decoration: none; font-size: 14.5px; font-weight: 600; border: none; cursor: pointer;
+    }
+    .btn-primary:hover { background: var(--blue-dark); }
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 6px;
+      background: #fff; color: var(--navy); text-decoration: none; font-size: 14.5px; font-weight: 600;
+      border: 1px solid #cbd5e1; cursor: pointer;
+    }
+    .btn-secondary:hover { border-color: var(--navy); background: #f8fafc; }
+    .contact-line {
+      display: flex; flex-wrap: wrap; gap: 12px 24px;
+      padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: #475569; font-weight: 500;
+    }
+    .contact-line a { text-decoration: none; }
+    .contact-line a:hover { color: var(--blue); }
+    .portrait-wrap { display: flex; justify-content: flex-end; align-items: center; }
+    .portrait-frame {
+      margin: 0; border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 10px;
+      width: 100%; max-width: 490px;
+      box-shadow: 0 24px 60px -28px rgba(11,31,58,.28);
+    }
+    .portrait-frame img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; background: #f8fafc; border-radius: 8px; display: block; }
+
+    /* Metrics Strip */
+    .metrics { background: var(--navy); color: #fff; }
+    .metrics-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .metric { padding: 28px 24px; border-right: 1px solid rgba(255,255,255,.15); }
+    .metric:last-child { border-right: none; }
+    .metric strong { display: block; font-size: 26px; font-weight: 600; line-height: 1.2; }
+    .metric span { display: block; margin-top: 6px; font-size: 14px; color: #cbd5e1; }
+
+    /* Sections */
+    section.band { padding: 92px 0; }
+    section.soft { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    section.bordered { border-bottom: 1px solid var(--line); }
+    .kicker { margin: 0 0 12px; font-size: 13px; font-weight: 600; letter-spacing: .12em; color: var(--blue); }
+    h2.sec-title { margin: 0 0 16px; font-size: clamp(28px, 3vw, 38px); font-weight: 700; letter-spacing: -.025em; line-height: 1.16; color: var(--navy); text-wrap: balance; }
+    .sec-lead { margin: 0; font-size: 16.5px; color: #475569; max-width: 66ch; line-height: 1.72; }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: 1.35fr .95fr; gap: 64px; align-items: start; }
+    .about-copy p { font-size: 16.5px; line-height: 1.78; color: #475569; margin: 0 0 18px; }
+    .platforms { margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .platforms .lbl { font-size: 13px; font-weight: 600; color: var(--muted); letter-spacing: .06em; margin: 0 0 8px; }
+    .platforms p { font-size: 15px; font-weight: 500; color: var(--navy); line-height: 1.95; margin: 0; }
+    aside.snapshot { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--bg-tint); }
+    aside.snapshot h3 { font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--navy); margin: 0; padding: 16px 24px; border-bottom: 1px solid var(--line); }
+    aside.snapshot dl { margin: 0; }
+    .fact { display: flex; justify-content: space-between; gap: 16px; padding: 14px 24px; border-bottom: 1px solid var(--line); font-size: 15px; }
+    .fact:last-child { border-bottom: none; }
+    .fact dt { color: var(--muted); font-weight: 500; }
+    .fact dd { margin: 0; color: var(--navy); font-weight: 600; text-align: right; }
+
+    /* Skills Matrix */
+    .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-top: 48px; }
+    .skill-cell { background: #fff; padding: 32px; }
+    .skill-num { font-size: 13px; color: var(--blue); font-weight: 500; display: block; margin-bottom: 12px; }
+    .skill-cell h3 { font-size: 19px; font-weight: 700; color: var(--navy); margin: 0 0 12px; }
+    .skill-cell p { font-size: 15.5px; line-height: 1.75; color: #475569; margin: 0; }
+
+    /* Highlights Tabs */
+    .head-flex { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 40px; }
+    .tabs { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 6px; }
+    .tab-btn { border: none; background: transparent; padding: 10px 16px; font-size: 13px; font-weight: 600; color: #475569; cursor: pointer; border-radius: 4px; white-space: nowrap; }
+    .tab-btn[aria-selected="true"] { background: var(--navy); color: #fff; }
+    .highlight-panel { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; }
+    .hp-head { display: flex; justify-content: space-between; gap: 24px; padding: 28px 32px; background: var(--bg-tint); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+    .hp-head h3 { font-size: 24px; font-weight: 700; color: var(--navy); margin: 6px 0 12px; }
+    .hp-metric { text-align: right; flex-shrink: 0; }
+    .hp-metric strong { display: block; font-size: 20px; color: var(--blue); }
+    .hp-cols { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .hp-col { padding: 28px 32px; border-right: 1px solid var(--line); }
+    .hp-col:last-child { border-right: none; }
+    .hp-col h4 { font-size: 13px; font-weight: 700; letter-spacing: .06em; color: var(--muted); margin: 0 0 14px; }
+    .hp-col ul { margin: 0; padding: 0; list-style: none; }
+    .hp-col li { font-size: 15.5px; line-height: 1.72; margin-bottom: 12px; color: #334155; }
+
+    /* Experience */
+    .exp-list { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; }
+    .exp-row { display: grid; grid-template-columns: 270px 1fr; gap: 40px; padding: 34px 36px; border-bottom: 1px solid var(--line); }
+    .exp-row:last-child { border-bottom: none; }
+    .exp-org { font-size: 17px; font-weight: 700; color: var(--navy); margin: 0 0 6px; }
+    .exp-date { font-size: 13.5px; color: #475569; margin: 0 0 4px; }
+    .exp-type { font-size: 13.5px; font-weight: 600; color: var(--blue); margin: 0; }
+    .exp-role { font-size: 21px; font-weight: 700; color: var(--navy); margin: 0 0 14px; }
+    .exp-bullets { margin: 0; padding-left: 20px; color: #475569; font-size: 16px; line-height: 1.74; }
+    .exp-bullets li { margin-bottom: 10px; }
+    .exp-bullets li::marker { color: var(--blue); }
+    .exp-row[hidden] { display: none; }
+
+    /* Certifications (dedicated section) */
+    .cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 48px; }
+    .cert-card {
+      display: flex; flex-direction: column; justify-content: space-between;
+      border: 1px solid var(--line); border-radius: 8px; background: var(--bg-tint); padding: 28px;
+    }
+    .cert-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+    .cert-issuer { font-size: 13px; font-weight: 600; color: var(--blue); }
+    .cert-idx { font-size: 12.5px; color: #94a3b8; }
+    .cert-card h3 { font-size: 17px; font-weight: 700; line-height: 1.4; color: var(--navy); margin: 0; }
+    .cert-detail { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; color: #475569; font-weight: 500; }
+    .cert-note { margin: 36px 0 0; padding-top: 24px; border-top: 1px solid var(--line); font-size: 15.5px; color: #475569; }
+
+    /* Education (dedicated section) */
+    .edu-list { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; margin-top: 48px; }
+    .edu-row { display: grid; grid-template-columns: 220px 1fr; gap: 40px; padding: 34px 36px; border-bottom: 1px solid var(--line); align-items: baseline; }
+    .edu-row:last-child { border-bottom: none; }
+    .edu-period { font-size: 15px; font-weight: 600; color: var(--blue); }
+    .edu-row h3 { font-size: 20px; font-weight: 700; color: var(--navy); margin: 0 0 6px; }
+    .edu-row p { margin: 0; font-size: 16px; font-weight: 500; color: #475569; }
+
+    /* Languages & Fields of Interest (dedicated section) */
+    .lang-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 48px; }
+    .lang-card { border: 1px solid var(--line); border-radius: 8px; background: var(--bg-tint); padding: 32px; }
+    .lang-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid var(--line); }
+    .lang-card h3 { font-size: 24px; font-weight: 700; color: var(--navy); margin: 0; }
+    .lang-lvl { font-size: 14px; font-weight: 600; color: var(--blue); }
+    .lang-card p { margin: 0; font-size: 16px; line-height: 1.75; color: #475569; }
+    .interests { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
+    .interests h3 { font-size: 13px; font-weight: 700; letter-spacing: .1em; color: var(--muted); margin: 0 0 24px; }
+    .interests ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 32px; }
+    .interests li { font-size: 15.5px; font-weight: 500; color: var(--navy); padding-bottom: 14px; border-bottom: 1px solid var(--line); line-height: 1.4; }
+
+    /* Contact & Footer */
+    section.contact { background: var(--navy); color: #fff; padding: 88px 0; }
+    .contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: center; }
+    .contact-grid h2 { color: #fff; font-size: clamp(28px, 3vw, 38px); margin: 12px 0 16px; font-weight: 700; letter-spacing: -.025em; }
+    .contact-grid p.c-lead { color: #cbd5e1; font-size: 16.5px; line-height: 1.75; max-width: 58ch; margin: 0 0 30px; }
+    .contact-cards { border-top: 1px solid rgba(255,255,255,.15); border-bottom: 1px solid rgba(255,255,255,.15); }
+    .c-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,.15); text-decoration: none; }
+    .c-row:last-child { border-bottom: none; }
+    .c-lbl { display: block; font-size: 13px; color: #94a3b8; }
+    .c-val { display: block; font-size: 16px; font-weight: 600; color: #fff; }
+    .copy-btn { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.3); border-radius: 5px; padding: 8px 14px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .copy-btn:hover { background: rgba(255,255,255,.1); }
+    footer { padding: 28px 0; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+    .foot-in { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .foot-in a { color: var(--navy); font-weight: 600; text-decoration: none; }
+
+    @media (max-width: 960px) {
+      nav.links { display: none; }
+      .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+      .portrait-frame { margin: 0 auto; max-width: 340px; }
+      .portrait-wrap { order: -1; }
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+      .metric:nth-child(2) { border-right: none; }
+      .metric:nth-child(1), .metric:nth-child(2) { border-bottom: 1px solid rgba(255,255,255,.15); }
+      .skills-grid, .cert-grid, .hp-cols, .lang-grid, .interests ul { grid-template-columns: 1fr; }
+      .hp-col { border-right: none; border-bottom: 1px solid var(--line); }
+      .hp-col:last-child { border-bottom: none; }
+      .exp-row, .edu-row { grid-template-columns: 1fr; gap: 12px; padding: 24px; }
+      .hp-metric { text-align: left; }
+    }
+    @media (max-width: 560px) {
+      .hero-grid { padding: 40px 20px 48px; }
+      section.band { padding: 64px 0; }
+      .metrics-grid { grid-template-columns: 1fr; }
+      .metric { border-right: none; border-bottom: 1px solid rgba(255,255,255,.15); }
+      .metric:last-child { border-bottom: none; }
+      .brand { font-size: 17px; }
+      .hide-xs { display: none; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#top">Md Mozaharul Islam</a>
+      <nav class="links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn-nav" href="./Md_Mozaharul_Islam_Resume.pdf" download="Md_Mozaharul_Islam_Resume.pdf"><span class="hide-xs">Download&nbsp;</span>Resume</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="meta-line">
+            Dhaka, Bangladesh<span class="sep">·</span>Remote<span class="sep">·</span><span class="avail">Immediate Availability (40+ hrs/week)</span>
+          </p>
+          <h1>Md Mozaharul Islam</h1>
+          <p class="roles">
+            AI Training Specialist<span class="sep">/</span>RLHF &amp; Rubric-Based Evaluation<span class="sep">/</span>Bengali Localization<span class="sep">/</span>Multimodal QA
+          </p>
+          <p class="lead justify">
+            AI training and data quality specialist with about four years of experience (2022–2026) in AI response evaluation, RLHF, and annotation across audio, video, and text. Strong in Bengali and English localization and transcription QA for Bangladeshi and Indian Bengali audiences, delivering accurate, guideline-compliant datasets for leading AI platforms.
+          </p>
+          <div class="cta-row">
+            <a class="btn-primary" href="./Md_Mozaharul_Islam_Resume.pdf" download="Md_Mozaharul_Islam_Resume.pdf">Download Resume (PDF)</a>
+            <a class="btn-secondary" href="./Md_Mozaharul_Islam_Resume.pdf" target="_blank" rel="noopener">Preview Resume PDF</a>
+          </div>
+          <div class="contact-line">
+            <a href="mailto:mozahar34@gmail.com">mozahar34@gmail.com</a>
+            <a href="https://wa.me/8801714425644" target="_blank" rel="noopener">+880 1714-425644</a>
+            <a href="https://www.linkedin.com/in/mdmozaharulislam" target="_blank" rel="noopener">linkedin.com/in/mdmozaharulislam</a>
+          </div>
+        </div>
+        <div class="portrait-wrap">
+          <figure class="portrait-frame">
+            <img src="./profile.png" alt="Md Mozaharul Islam — Portrait" width="1200" height="1200">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Career metrics">
+      <div class="wrap metrics-grid">
+        <div class="metric"><strong class="mono">4 Years</strong><span>AI training &amp; evaluation (2022–2026)</span></div>
+        <div class="metric"><strong class="mono">~2,500</strong><span>Bengali SMS QA tasks · 95% accuracy</span></div>
+        <div class="metric"><strong class="mono">~2,400</strong><span>Audio, video &amp; multimodal QA tasks</span></div>
+        <div class="metric"><strong class="mono">60+</strong><span>Certifications &amp; platform assessments</span></div>
+      </div>
+    </section>
+
+    <section id="about" class="band">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <p class="kicker">Professional Summary</p>
+          <h2 class="sec-title">Precision across language, audio, video, and model evaluation.</h2>
+          <p class="justify">AI training and data quality specialist with about four years of experience (2022–2026) in AI response evaluation, RLHF, and annotation across audio, video, and text. Strong in Bengali and English localization and transcription QA for Bangladeshi and Indian Bengali audiences.</p>
+          <p class="justify">Completed about 2,000 audio, 200 video, and 200 multimodal QA tasks, plus about 2,500 SMS data QA tasks at 95% accuracy, alongside ~1,500 graded AI-generated responses across general knowledge, conversational chat, instruction following, and Bengali–English localization and translation.</p>
+          <p class="justify">Backed by a Bachelor of Science in Computer Science and Engineering from BRAC University, 100+ projects and 200+ completed freelance jobs, and a 100% score on OneForma’s Harmful Content Conformity Certification. Available immediately for remote engagements at 40+ hours per week.</p>
+          <div class="platforms">
+            <p class="lbl">Platforms &amp; Tools</p>
+            <p class="justify">Outlier · OneForma · Scale AI · RWS TrainAI · Mindrift · AfterQuery · Microsoft Excel · Microsoft Word · Google Sheets · Google Docs · SQL · Canva</p>
+          </div>
+        </div>
+        <aside class="snapshot">
+          <h3>Profile Snapshot</h3>
+          <dl>
+            <div class="fact"><dt>Location</dt><dd>Dhaka, Bangladesh</dd></div>
+            <div class="fact"><dt>Work Arrangement</dt><dd>Remote</dd></div>
+            <div class="fact"><dt>Availability</dt><dd>Immediate · 40+ hrs/week</dd></div>
+            <div class="fact"><dt>Experience</dt><dd>2022–2026 (~4 years)</dd></div>
+            <div class="fact"><dt>Degree</dt><dd>B.Sc. in CSE, BRAC University</dd></div>
+            <div class="fact"><dt>Bengali</dt><dd>Native (BD &amp; IN variants)</dd></div>
+            <div class="fact"><dt>English</dt><dd>Advanced (US, UK &amp; AU usage)</dd></div>
+            <div class="fact"><dt>Safety Certification</dt><dd>100% (OneForma)</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="skills" class="band soft">
+      <div class="wrap">
+        <p class="kicker">Core Skills</p>
+        <h2 class="sec-title">Capabilities across the AI data lifecycle</h2>
+        <p class="sec-lead justify">Comprehensive technical, linguistic, and quality assurance skills drawn directly from four years of hands-on AI evaluation, transcription QA, localization, and multimodal annotation work.</p>
+        <div class="skills-grid">
+          <article class="skill-cell"><span class="skill-num mono">01</span><h3>AI Evaluation</h3><p class="justify">RLHF; Rubric-based response evaluation; LLM evaluation; Prompt evaluation; Side-by-side comparison; Model alignment; AI safety and bias awareness; Harmful content review; GenAI.</p></article>
+          <article class="skill-cell"><span class="skill-num mono">02</span><h3>Annotation &amp; Data QA</h3><p class="justify">Audio and video annotation; Image annotation and segmentation; Multimodal data QA; Data labeling and classification; Annotation accuracy checks; Guideline compliance; QA auditing; PII-redaction awareness.</p></article>
+          <article class="skill-cell"><span class="skill-num mono">03</span><h3>Audio &amp; Transcription</h3><p class="justify">Transcription QA; Speaker-turn tagging; Background-noise and disfluency marking; Timing and formatting checks; Digital dictation.</p></article>
+          <article class="skill-cell"><span class="skill-num mono">04</span><h3>Localization &amp; Language</h3><p class="justify">Bengali (Bangladeshi and Indian variants); English (US, UK and Australian usage); Localization; Translation; Copy editing; Proofreading; Terminology checks; Cultural nuance review.</p></article>
+          <article class="skill-cell"><span class="skill-num mono">05</span><h3>Platforms &amp; Tools</h3><p class="justify">Outlier; OneForma; Scale AI; RWS TrainAI; Mindrift; AfterQuery; Microsoft Excel &amp; Word; Google Sheets &amp; Docs; SQL &amp; Canva.</p></article>
+          <article class="skill-cell"><span class="skill-num mono">06</span><h3>Professional</h3><p class="justify">Attention to detail; Analytical thinking; Online research and fact-checking; Data entry; Remote project execution; New hire training; Online moderation.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="band bordered">
+      <div class="wrap">
+        <div class="head-flex">
+          <div>
+            <p class="kicker">Verified Project Highlights</p>
+            <h2 class="sec-title">Documented scope and quality standards</h2>
+            <p class="sec-lead justify">Select a workstream below to inspect verified deliverables, evaluation criteria, and documented outcomes reported across Appen Experts, TELUS Digital AI Community, and Outlier.</p>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Project highlights">
+            <button class="tab-btn" type="button" role="tab" aria-selected="true" data-target="hl-transcription">Transcription QA</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-target="hl-sms">Bengali SMS QA</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-target="hl-rlhf">RLHF &amp; Multimodal</button>
+          </div>
+        </div>
+
+        <article id="hl-transcription" class="highlight-panel" role="tabpanel">
+          <div class="hp-head">
+            <div>
+              <p class="meta-line" style="margin:0;">Appen Experts · Contract · <span class="mono">Sep 2026 – Dec 2026</span></p>
+              <h3>Short-Term AI Audio Transcription Quality Assurance</h3>
+              <p class="justify" style="margin:0;font-size:16px;color:#475569;max-width:68ch;">Quality-checked 50 hours of audio transcriptions for a short-term AI training project, ensuring strict linguistic accuracy, precise timing alignment, and uniform formatting conventions across every audio segment.</p>
+            </div>
+            <div class="hp-metric"><strong class="mono">50 hrs audited</strong><span style="font-size:13px;color:#64748b;">Verified volume</span></div>
+          </div>
+          <div class="hp-cols">
+            <div class="hp-col"><h4>Key Responsibilities</h4><ul><li class="justify">Verified linguistic accuracy, timestamps, and formatting rules against strict project guidelines.</li><li class="justify">Applied consistent speaker-turn tagging across single- and multi-speaker recordings.</li><li class="justify">Standardized background-noise notation, disfluency marking, and punctuation across all files.</li></ul></div>
+            <div class="hp-col"><h4>Quality Benchmarks</h4><ul><li>✓ Speaker-turn tagging consistency</li><li>✓ Disfluency &amp; background-noise marking</li><li>✓ Timestamp &amp; punctuation compliance</li></ul></div>
+            <div class="hp-col"><h4>Documented Outcome</h4><p class="justify" style="margin:0;font-size:16px;font-weight:500;color:var(--navy);">Delivered clean, guideline-compliant audio transcripts ready for downstream speech and AI model training.</p></div>
+          </div>
+        </article>
+
+        <article id="hl-sms" class="highlight-panel" role="tabpanel" hidden>
+          <div class="hp-head">
+            <div>
+              <p class="meta-line" style="margin:0;">TELUS Digital AI Community · Contract · <span class="mono">Aug 2026 – Nov 2026</span></p>
+              <h3>Bengali SMS Data Collection Quality Assurance</h3>
+              <p class="justify" style="margin:0;font-size:16px;color:#475569;max-width:68ch;">Reviewed approximately 2,500 Bengali SMS data QA tasks for completeness, formatting, natural phrasing, and strict guideline compliance across Bangladeshi and Indian Bengali variants while upholding privacy safeguards.</p>
+            </div>
+            <div class="hp-metric"><strong class="mono">~2,500 tasks · 95%</strong><span style="font-size:13px;color:#64748b;">Verified volume</span></div>
+          </div>
+          <div class="hp-cols">
+            <div class="hp-col"><h4>Key Responsibilities</h4><ul><li class="justify">Audited ~2,500 Bengali SMS entries while maintaining 95% review accuracy across both assigned projects.</li><li class="justify">Applied strict data-privacy and PII-redaction rules prior to approving records for submission.</li><li class="justify">Verified grammatical accuracy and authentic regional tone for Bangladeshi and Indian audiences.</li></ul></div>
+            <div class="hp-col"><h4>Quality Benchmarks</h4><ul><li>✓ 95% QA accuracy benchmark</li><li>✓ PII-redaction &amp; privacy rules</li><li>✓ Bangladeshi &amp; Indian Bengali tone</li></ul></div>
+            <div class="hp-col"><h4>Documented Outcome</h4><p class="justify" style="margin:0;font-size:16px;font-weight:500;color:var(--navy);">Completed both projects and received official completion confirmation from the TELUS Digital AI Community team.</p></div>
+          </div>
+        </article>
+
+        <article id="hl-rlhf" class="highlight-panel" role="tabpanel" hidden>
+          <div class="hp-head">
+            <div>
+              <p class="meta-line" style="margin:0;">Outlier · Remote · <span class="mono">Jan 2024 – Nov 2026</span></p>
+              <h3>Multimodal Data QA &amp; Side-by-Side RLHF Model Evaluation</h3>
+              <p class="justify" style="margin:0;font-size:16px;color:#475569;max-width:68ch;">Executed high-volume multimodal annotation alongside rubric-based LLM response evaluation on Outlier, combining technical guideline adherence with detailed written justifications for every comparative rating.</p>
+            </div>
+            <div class="hp-metric"><strong class="mono">~3,900 total items</strong><span style="font-size:13px;color:#64748b;">Verified volume</span></div>
+          </div>
+          <div class="hp-cols">
+            <div class="hp-col"><h4>Key Responsibilities</h4><ul><li class="justify">Completed ~2,000 audio annotations, ~200 video annotations, and ~200 multimodal data QA tasks.</li><li class="justify">Graded ~1,500 AI-generated responses across general knowledge, conversational chat, instruction following, and Bengali &amp; English localization and translation.</li><li class="justify">Compared model responses side by side and evaluated prompts with clear, rubric-grounded justifications.</li></ul></div>
+            <div class="hp-col"><h4>Quality Benchmarks</h4><ul><li>✓ Audio, video &amp; multimodal QA</li><li>✓ Side-by-side RLHF ranking</li><li>✓ Rubric-backed written justification</li></ul></div>
+            <div class="hp-col"><h4>Documented Outcome</h4><p class="justify" style="margin:0;font-size:16px;font-weight:500;color:var(--navy);">Sustained cross-modal evaluation coverage supporting model alignment, safety, and bilingual response quality.</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="band soft">
+      <div class="wrap">
+        <div class="head-flex">
+          <div>
+            <p class="kicker">Professional Experience</p>
+            <h2 class="sec-title">Career history (2022–2026)</h2>
+          </div>
+          <div class="tabs" role="group" aria-label="Filter experience">
+            <button class="tab-btn filter-btn" type="button" aria-pressed="true" data-filter="All">All</button>
+            <button class="tab-btn filter-btn" type="button" aria-pressed="false" data-filter="Contract">Contract</button>
+            <button class="tab-btn filter-btn" type="button" aria-pressed="false" data-filter="Remote">Remote</button>
+            <button class="tab-btn filter-btn" type="button" aria-pressed="false" data-filter="Self-Employed">Self-Employed</button>
+          </div>
+        </div>
+        <div class="exp-list">
+          <article class="exp-row" data-type="Contract">
+            <div><h3 class="exp-org">Appen Experts</h3><p class="exp-date mono">Sep 2026 – Dec 2026</p><p class="exp-type">Contract</p></div>
+            <div><h4 class="exp-role">Transcription QA</h4><ul class="exp-bullets"><li class="justify">Quality-checked 50 hours of audio transcriptions for a short-term AI training project, verifying linguistic accuracy, timing, and formatting against strict guidelines.</li><li class="justify">Applied speaker-turn tagging, background-noise and disfluency marking, and punctuation standards consistently across files.</li></ul></div>
+          </article>
+          <article class="exp-row" data-type="Contract">
+            <div><h3 class="exp-org">TELUS Digital AI Community</h3><p class="exp-date mono">Aug 2026 – Nov 2026</p><p class="exp-type">Contract</p></div>
+            <div><h4 class="exp-role">SMS Data Collection Quality Assurance</h4><ul class="exp-bullets"><li class="justify">Reviewed ~2,500 Bengali SMS data QA tasks for completeness, formatting, natural phrasing, and guideline compliance, maintaining 95% accuracy.</li><li class="justify">Applied strict data-privacy and PII-redaction rules and ensured grammatical accuracy and an authentic regional tone for Bangladeshi and Indian audiences.</li><li class="justify">Completed both projects and received official completion confirmation.</li></ul></div>
+          </article>
+          <article class="exp-row" data-type="Remote">
+            <div><h3 class="exp-org">Outlier</h3><p class="exp-date mono">Jan 2024 – Nov 2026</p><p class="exp-type">Remote</p></div>
+            <div><h4 class="exp-role">AI Data Annotation &amp; Evaluation Contributor</h4><ul class="exp-bullets"><li class="justify">Completed ~2,000 audio annotations, ~200 video annotations, and ~200 multimodal data QA tasks, following task-specific instructions and quality standards.</li><li class="justify">Graded ~1,500 AI-generated responses across general knowledge, conversational chat, instruction following, and Bengali &amp; English localization and translation.</li><li class="justify">Compared model responses side by side and evaluated prompts on Outlier's RLHF and rubric-based platform, writing a clear justification for every rating.</li></ul></div>
+          </article>
+          <article class="exp-row" data-type="Contract">
+            <div><h3 class="exp-org">RWS</h3><p class="exp-date mono">Sep 2025 – Sep 2026</p><p class="exp-type">Contract</p></div>
+            <div><h4 class="exp-role">Bengali Localization &amp; Data Evaluator</h4><ul class="exp-bullets"><li class="justify">Reviewed Bengali text and translated content for grammar, linguistic accuracy, cultural nuance and clarity.</li><li class="justify">Ran terminology checks, localization verification and post-editing for Bengali-speaking audiences.</li></ul></div>
+          </article>
+          <article class="exp-row" data-type="Self-Employed">
+            <div><h3 class="exp-org">Self-Employed</h3><p class="exp-date mono">Jan 2022 – Dec 2026</p><p class="exp-type">Self-Employed</p></div>
+            <div><h4 class="exp-role">Freelance AI Training, Annotation &amp; Bengali Language Work</h4><ul class="exp-bullets"><li class="justify">Scored AI-generated responses against task rubrics for accuracy, relevance, and instruction-following.</li><li class="justify">Worked on 100+ projects and completed 200+ freelance jobs across short- and long-term AI training and annotation work.</li><li class="justify">Annotated text, audio, and image data across multiple AI training platforms.</li><li class="justify">Reviewed localization, translation, chatbot conversational text, and AI prompts and responses for correct Bangladeshi and Indian Bengali terminology and phrasing.</li><li class="justify">Performed online fact-checking and web research; handled data entry and document review under confidentiality.</li></ul></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="band bordered">
+      <div class="wrap">
+        <p class="kicker">Certifications &amp; Assessments</p>
+        <h2 class="sec-title">Verified credentials and platform assessments</h2>
+        <p class="sec-lead justify">Completed 60+ certifications and assessments in total across AI training, safety conformity, data annotation, and English language proficiency. Key credentials are listed below.</p>
+        <div class="cert-grid">
+          <article class="cert-card"><div><div class="cert-top"><span class="cert-issuer">OneForma</span><span class="cert-idx mono">01</span></div><h3>Harmful Content Conformity Certification</h3></div><p class="cert-detail mono">100% score</p></article>
+          <article class="cert-card"><div><div class="cert-top"><span class="cert-issuer">OneForma Community</span><span class="cert-idx mono">02</span></div><h3>AI Expert Foundations Pathway</h3></div></article>
+          <article class="cert-card"><div><div class="cert-top"><span class="cert-issuer">Mercor</span><span class="cert-idx mono">03</span></div><h3>Introduction to AI Agent</h3></div></article>
+          <article class="cert-card"><div><div class="cert-top"><span class="cert-issuer">AfterQuery Experts</span><span class="cert-idx mono">04</span></div><h3>Human Data 101</h3></div></article>
+          <article class="cert-card"><div><div class="cert-top"><span class="cert-issuer">AfterQuery Experts</span><span class="cert-idx mono">05</span></div><h3>Data Annotations 101</h3></div><p class="cert-detail mono">training and assessment</p></article>
+          <article class="cert-card"><div><div class="cert-top"><span class="cert-issuer">Sovrano AI</span><span class="cert-idx mono">06</span></div><h3>AI Training and Evaluation: The Basics</h3></div><p class="cert-detail mono">Dec 2026</p></article>
+          <article class="cert-card"><div><div class="cert-top"><span class="cert-issuer">Corpshore AI</span><span class="cert-idx mono">07</span></div><h3>English (International Standard) Reading and Usage Skill Assessment Certificate</h3></div><p class="cert-detail mono">Oct 2026</p></article>
+          <article class="cert-card"><div><div class="cert-top"><span class="cert-issuer">Outlier</span><span class="cert-idx mono">08</span></div><h3>Language Proficiency Assessment</h3></div><p class="cert-detail mono">passed</p></article>
+          <article class="cert-card"><div><div class="cert-top"><span class="cert-issuer">Outlier</span><span class="cert-idx mono">09</span></div><h3>Rubric-Based AI Evaluation Onboarding Assessment</h3></div><p class="cert-detail mono">passed</p></article>
+        </div>
+        <p class="cert-note justify"><strong style="color:var(--navy);">Note:</strong> Completed 60+ certifications and assessments in total, as required by individual projects and platforms.</p>
+      </div>
+    </section>
+
+    <section id="education" class="band soft">
+      <div class="wrap">
+        <p class="kicker">Education</p>
+        <h2 class="sec-title">Academic background</h2>
+        <p class="sec-lead justify">Formal foundation in computer science, engineering, and analytical problem-solving supporting rigorous AI evaluation and quality assurance.</p>
+        <div class="edu-list">
+          <article class="edu-row"><span class="edu-period mono">2016 – 2020</span><div><h3>B.Sc. in Computer Science and Engineering</h3><p>BRAC University</p></div></article>
+          <article class="edu-row"><span class="edu-period mono">2013 – 2015</span><div><h3>Higher Secondary Certificate (HSC), Science</h3><p>Gaibandha Government College</p></div></article>
+          <article class="edu-row"><span class="edu-period mono">2012 – 2013</span><div><h3>Secondary School Certificate (SSC), Science</h3><p>Bazarpara High School</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="languages" class="band">
+      <div class="wrap">
+        <p class="kicker">Languages &amp; Focus Areas</p>
+        <h2 class="sec-title">Bilingual proficiency and fields of interest</h2>
+        <p class="sec-lead justify">Native Bengali and advanced English coverage across regional variants, combined with focused specialization in responsible AI, evaluation, and low-resource language technology.</p>
+        <div class="lang-grid">
+          <article class="lang-card">
+            <div class="lang-head"><h3>Bengali</h3><span class="lang-lvl">Native</span></div>
+            <p class="justify">Bangladeshi and Indian variants; reading, writing, localization and review.</p>
+          </article>
+          <article class="lang-card">
+            <div class="lang-head"><h3>English</h3><span class="lang-lvl">Advanced</span></div>
+            <p class="justify">US, UK and Australian usage; reading, writing, evaluation and QA.</p>
+          </article>
+        </div>
+        <div class="interests">
+          <h3>Fields of Interest</h3>
+          <ul>
+            <li>RLHF &amp; Rubric-Based Evaluation</li>
+            <li>LLM Evaluation &amp; AI Safety</li>
+            <li>Conversational AI &amp; Chatbot Response Evaluation</li>
+            <li>Responsible AI Data Collection &amp; Bias Mitigation</li>
+            <li>Data Quality &amp; Privacy Standards</li>
+            <li>Quality Assurance</li>
+            <li>Speech &amp; Audio AI</li>
+            <li>Multimodal AI Data Annotation (audio, video, image)</li>
+            <li>Multimodal Data QA</li>
+            <li>Bengali Language Technology &amp; Localization</li>
+            <li>Bengali NLP &amp; Low-Resource Language AI</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="kicker" style="color:#93c5fd;">Contact &amp; Availability</p>
+          <h2>Available immediately for remote AI training and QA engagements.</h2>
+          <p class="c-lead justify">Open to contract, project-based, and ongoing remote roles in RLHF and rubric-based evaluation, transcription QA, multimodal data annotation, and Bengali–English localization at 40+ hours per week.</p>
+          <a class="btn-secondary" href="./Md_Mozaharul_Islam_Resume.pdf" download="Md_Mozaharul_Islam_Resume.pdf" style="border-color:#fff;">Download Full Resume (PDF)</a>
+        </div>
+        <div class="contact-cards">
+          <div class="c-row">
+            <a href="mailto:mozahar34@gmail.com" style="text-decoration:none;"><span class="c-lbl">Email</span><span class="c-val">mozahar34@gmail.com</span></a>
+            <button type="button" class="copy-btn" id="copy-email">Copy</button>
+          </div>
+          <a class="c-row" href="https://wa.me/8801714425644" target="_blank" rel="noopener"><div><span class="c-lbl">WhatsApp</span><span class="c-val mono">+880 1714-425644</span></div></a>
+          <a class="c-row" href="https://www.linkedin.com/in/mdmozaharulislam" target="_blank" rel="noopener"><div><span class="c-lbl">LinkedIn</span><span class="c-val">linkedin.com/in/mdmozaharulislam</span></div></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-in">
+      <span>© 2026 Md Mozaharul Islam · Dhaka, Bangladesh</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.tabs [role="tab"]').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var target = btn.getAttribute('data-target');
+        document.querySelectorAll('.tabs [role="tab"]').forEach(function(t) {
+          t.setAttribute('aria-selected', t === btn ? 'true' : 'false');
+        });
+        document.querySelectorAll('.highlight-panel').forEach(function(p) {
+          p.hidden = p.id !== target;
+        });
+      });
+    });
+    document.querySelectorAll('.filter-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var f = btn.getAttribute('data-filter');
+        document.querySelectorAll('.filter-btn').forEach(function(b) {
+          var on = b === btn;
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+          b.style.background = on ? '#0b1f3a' : 'transparent';
+          b.style.color = on ? '#fff' : '#475569';
+        });
+        document.querySelectorAll('.exp-row').forEach(function(row) {
+          row.hidden = f !== 'All' && row.getAttribute('data-type') !== f;
+        });
+      });
+    });
+    var activeFilter = document.querySelector('.filter-btn[aria-pressed="true"]');
+    if (activeFilter) { activeFilter.style.background = '#0b1f3a'; activeFilter.style.color = '#fff'; }
+
+    var copyBtn = document.getElementById('copy-email');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function() {
+        var email = 'mozahar34@gmail.com';
+        function done() {
+          copyBtn.textContent = 'Copied';
+          setTimeout(function() { copyBtn.textContent = 'Copy'; }, 2000);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(done).catch(fallback);
+        } else { fallback(); }
+        function fallback() {
+          var t = document.createElement('textarea');
+          t.value = email; t.setAttribute('readonly','');
+          t.style.position = 'fixed'; t.style.opacity = '0';
+          document.body.appendChild(t); t.select();
+          try { document.execCommand('copy'); done(); } catch(e) {}
+          t.remove();
+        }
+      });
+    }
+  </script>
+</body>
+</html>
